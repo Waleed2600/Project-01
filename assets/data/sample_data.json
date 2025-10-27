@@ -1,0 +1,94 @@
+{
+  "sampleTransactions": [
+    {
+      "amount": 3500.00,
+      "type": "income",
+      "category": "Salary",
+      "date": "2024-01-01",
+      "note": "Monthly salary"
+    },
+    {
+      "amount": 120.50,
+      "type": "expense",
+      "category": "Food & Dining",
+      "date": "2024-01-02",
+      "note": "Grocery shopping"
+    },
+    {
+      "amount": 45.00,
+      "type": "expense",
+      "category": "Transportation",
+      "date": "2024-01-03",
+      "note": "Gas fill-up"
+    },
+    {
+      "amount": 25.99,
+      "type": "expense",
+      "category": "Entertainment",
+      "date": "2024-01-04",
+      "note": "Movie tickets"
+    },
+    {
+      "amount": 500.00,
+      "type": "income",
+      "category": "Freelance",
+      "date": "2024-01-05",
+      "note": "Web development project"
+    },
+    {
+      "amount": 80.00,
+      "type": "expense",
+      "category": "Utilities",
+      "date": "2024-01-06",
+      "note": "Electricity bill"
+    },
+    {
+      "amount": 1200.00,
+      "type": "expense",
+      "category": "Rent/Housing",
+      "date": "2024-01-07",
+      "note": "Monthly rent"
+    },
+    {
+      "amount": 65.00,
+      "type": "expense",
+      "category": "Healthcare",
+      "date": "2024-01-08",
+      "note": "Doctor visit"
+    }
+  ],
+  "sampleSavingsGoals": [
+    {
+      "name": "Emergency Fund",
+      "targetAmount": 5000.00,
+      "currentAmount": 1250.00,
+      "dueDate": "2024-12-31",
+      "description": "Build emergency fund for unexpected expenses"
+    },
+    {
+      "name": "Vacation Fund",
+      "targetAmount": 2000.00,
+      "currentAmount": 600.00,
+      "dueDate": "2024-06-30",
+      "description": "Save for summer vacation"
+    },
+    {
+      "name": "New Laptop",
+      "targetAmount": 1500.00,
+      "currentAmount": 800.00,
+      "dueDate": "2024-03-31",
+      "description": "Upgrade to new MacBook Pro"
+    }
+  ],
+  "budgetThresholds": {
+    "overall": 2500.00,
+    "categories": {
+      "Food & Dining": 400.00,
+      "Transportation": 150.00,
+      "Entertainment": 100.00,
+      "Utilities": 200.00,
+      "Healthcare": 150.00,
+      "Shopping": 300.00
+    }
+  }
+}

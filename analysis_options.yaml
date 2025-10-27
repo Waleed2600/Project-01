@@ -1,0 +1,21 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Style rules
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    prefer_const_declarations: true
+    use_key_in_widget_constructors: true
+    
+    # Error prevention
+    avoid_print: true
+    avoid_unnecessary_containers: true
+    avoid_web_libraries_in_flutter: true
+    
+    # Code organization
+    sort_constructors_first: true
+    sort_unnamed_constructors_first: true
+    
+    # Performance
+    prefer_const_constructors_in_immutables: true
